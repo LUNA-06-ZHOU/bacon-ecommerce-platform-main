@@ -1,0 +1,273 @@
+/*用于全局样式*/
+:root {
+    --primary-color: #980B32;
+    --primary-dark: #5A0B72;
+    --text-color: #241B2F;
+    --text-light: #756D7E;
+    --background-color: #fff;
+    --background-light: #F4EFF7;
+    --page-bg: #FFFFFF;
+    --border-color: #E9E4EE;
+    --card-shadow: 0 4px 20px rgba(55, 35, 75, 0.16);
+    --card-shadow-hover: 0 12px 36px rgba(90, 11, 114, 0.26);
+
+    /* deep purple palette */
+    --purple-dark: #5A0B72;
+    --purple-main: #7B189F;
+    --purple-light: #9226B3;
+
+    /* wine red palette (prices, favorites, promotions) */
+    --wine-dark: #85072B;
+    --wine-main: #980B32;
+    --wine-hover: #AD1745;
+    --wine-light-bg: #F8EDF1;
+
+    /* service yellow */
+    --yellow-main: #F4D35E;
+    --yellow-light: #F8E58A;
+    --yellow-text: #6A4A00;
+
+    /* category accent colors */
+    --cat-digital: #5A0B72;
+    --cat-fashion: #9226B3;
+    --cat-home: #7B189F;
+    --cat-hot: #980B32;
+    --cat-new: #F4D35E;
+    --cat-smart: #7B189F;
+
+    /* icon gradient - deep purple */
+    --icon-gradient: linear-gradient(135deg, #5A0B72 0%, #7B189F 55%, #9226B3 100%);
+    --icon-purple: #7B189F;
+    --icon-glow: 0 6px 18px rgba(90, 11, 114, 0.24);
+}
+
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen,
+    Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+}
+
+#app {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.auth-page {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 430px;
+    gap: 24px;
+    max-width: 1180px;
+    min-height: calc(100vh - 210px);
+    margin: 0 auto;
+    padding: 32px 20px 56px;
+}
+
+.auth-visual,
+.auth-panel {
+    border: 1px solid rgba(17, 24, 39, 0.06);
+    border-radius: 16px;
+    box-shadow: 0 14px 34px rgba(17, 24, 39, 0.06);
+}
+
+.auth-visual {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 520px;
+    overflow: hidden;
+    padding: 40px;
+    color: #fff;
+    background:
+    linear-gradient(120deg, rgba(15, 23, 42, 0.92), rgba(99, 102, 241, 0.35)),
+    url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1800&q=85') center/cover;
+}
+
+.auth-visual span,
+.auth-heading span {
+    display: inline-flex;
+    margin-bottom: 10px;
+    font-size: 13px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.auth-visual h1 {
+    max-width: 560px;
+    margin: 0;
+    font-size: 42px;
+    line-height: 1.12;
+}
+
+.auth-visual p {
+    max-width: 520px;
+    margin: 16px 0 0;
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.8;
+}
+
+.auth-visual ul {
+    display: grid;
+    gap: 12px;
+    max-width: 560px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.auth-visual li {
+    padding: 12px 14px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+}
+
+.auth-panel {
+    align-self: center;
+    padding: 34px;
+    background: #fff;
+}
+
+.auth-heading h2 {
+    margin: 0;
+    color: #241B2F;
+    font-size: 30px;
+}
+
+.auth-heading span {
+    color: #980B32;
+}
+
+.auth-heading p {
+    margin: 10px 0 0;
+    color: #756D7E;
+    line-height: 1.6;
+}
+
+.auth-form {
+    display: grid;
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.auth-form label {
+    display: grid;
+    gap: 8px;
+}
+
+.auth-form label span {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.auth-form input {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 48px;
+    border: 1px solid #948B9D;
+    border-radius: 12px;
+    padding: 0 14px;
+    outline: none;
+    color: #241B2F;
+    background: #fafafa;
+    font-size: 15px;
+}
+
+.auth-form input:focus {
+    border-color: #980B32;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(111, 76, 195, 0.1);
+}
+
+.auth-error {
+    margin: 0;
+    padding: 10px 12px;
+    color: #b91c1c;
+    background: #F4EFF7;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+.auth-form button {
+    min-height: 50px;
+    border: 0;
+    color: #fff;
+    background: linear-gradient(135deg, #5A0B72 0%, #7B189F 55%, #9226B3 100%);
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.auth-form button:disabled {
+    opacity: 0.68;
+    cursor: not-allowed;
+}
+
+.auth-form footer {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    color: #756D7E;
+    font-size: 14px;
+}
+
+.auth-form a {
+    color: #980B32;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+@media (max-width: 900px) {
+    .auth-page {
+        grid-template-columns: 1fr;
+        padding: 18px 12px 40px;
+    }
+
+    .auth-visual {
+        min-height: auto;
+        gap: 28px;
+        padding: 28px;
+    }
+
+    .auth-visual h1 {
+        font-size: 32px;
+    }
+
+    .auth-panel {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
